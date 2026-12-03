@@ -50,6 +50,23 @@ I am a **Biochemistry and Biotechnology** student at **North South University** 
 
 ---
 
+### Featured Public Showcase
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/irtizashafin/in-silico-drug-discovery-benchmark"><strong>in-silico-drug-discovery-benchmark</strong></a> &nbsp;
+      <img src="https://img.shields.io/badge/PDB-2W9G-0284C7?style=flat-square" alt="PDB 2W9G" />
+      <img src="https://img.shields.io/badge/Vina---7.78%20kcal%2Fmol-14B8A6?style=flat-square" alt="-7.78 kcal/mol" />
+      <img src="https://img.shields.io/badge/RMSD-0.393%20%C3%85-059669?style=flat-square" alt="0.393 A" />
+      <br />
+      <sub>End-to-end <em>in silico</em> drug discovery benchmark using wild-type <em>S. aureus</em> DHFR (<code>2W9G</code>, 1.95 Å) &amp; FDA-approved Trimethoprim — featuring Ramachandran validation (<code>96.4%</code> favored, <code>0</code> outliers), AutoDock Vina v1.2.7 co-crystal re-docking (<code>0.393 Å</code> RMSD with NADPH cofactor control), ray-traced PyMOL 3D interaction renders, and standardized DFT/ADMET/MD protocols.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Technical Toolkit & Competencies
 
 | Domain | Tools, Platforms & Methods |
