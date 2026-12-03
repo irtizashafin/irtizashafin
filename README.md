@@ -74,9 +74,9 @@ I am a **Biochemistry and Biotechnology** student at **North South University** 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=irtizashafin&background=0D1117&border=1E3A4C&stroke=1E3A4C&ring=14B8A6&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=14B8A6&sideLabels=94A3B8&dates=94A3B8&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=irtizashafin&background=FFFFFF&border=CBD5E1&stroke=CBD5E1&ring=0D9488&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0D9488&sideLabels=475569&dates=475569&border_radius=12" />
-    <img src="https://streak-stats.demolab.com/?user=irtizashafin&background=0D1117&border=1E3A4C&stroke=1E3A4C&ring=14B8A6&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=14B8A6&sideLabels=94A3B8&dates=94A3B8&border_radius=12" alt="GitHub Contribution Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=irtizashafin&background=0D1117&border=1E3A4C&stroke=1E3A4C&ring=14B8A6&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=14B8A6&sideLabels=94A3B8&dates=94A3B8&border_radius=12&disable_animations=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=irtizashafin&background=FFFFFF&border=CBD5E1&stroke=CBD5E1&ring=0D9488&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0D9488&sideLabels=475569&dates=475569&border_radius=12&disable_animations=true" />
+    <img src="https://streak-stats.demolab.com/?user=irtizashafin&background=0D1117&border=1E3A4C&stroke=1E3A4C&ring=14B8A6&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=14B8A6&sideLabels=94A3B8&dates=94A3B8&border_radius=12&disable_animations=true" alt="GitHub Contribution Streak" />
   </picture>
 </div>
 
