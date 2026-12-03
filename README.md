@@ -50,9 +50,19 @@ I am a **Biochemistry and Biotechnology** student at **North South University** 
 
 ---
 
-### Featured Public Showcase
+### Featured Public Showcases
 
 <table>
+  <tr>
+    <td>
+      <a href="https://github.com/irtizashafin/mrsa-guanidine-in-silico-drug-design"><strong>mrsa-guanidine-in-silico-drug-design</strong></a> &nbsp;
+      <img src="https://img.shields.io/badge/Excel-9%20Workbooks%20%7C%2037%20Charts-217346?style=flat-square" alt="9 Excel Workbooks" />
+      <img src="https://img.shields.io/badge/Discovery%20Studio-2D%20%26%203D-1D4ED8?style=flat-square" alt="Discovery Studio" />
+      <img src="https://img.shields.io/badge/GROMACS%20MD-100%20ns%20%2B%20PCA-0D9488?style=flat-square" alt="100 ns MD + PCA" />
+      <br />
+      <sub>Multi-target computational drug design study of guanidine-functionalized leads against five MRSA targets (<code>ClfA</code>, <code>PBP2a</code>, <code>ClfB</code>, <code>IcaA</code>, <code>AgrA</code>) — featuring 9 Excel workbooks with 37 native charts, BIOVIA Discovery Studio &amp; Chimera interaction packages, Gaussian DFT/TDOS profiles, PyMOL 3D poses, and 100 ns GROMACS MD &amp; PCA datasets.</sub>
+    </td>
+  </tr>
   <tr>
     <td>
       <a href="https://github.com/irtizashafin/in-silico-drug-discovery-benchmark"><strong>in-silico-drug-discovery-benchmark</strong></a> &nbsp;
@@ -60,7 +70,7 @@ I am a **Biochemistry and Biotechnology** student at **North South University** 
       <img src="https://img.shields.io/badge/Vina---7.78%20kcal%2Fmol-14B8A6?style=flat-square" alt="-7.78 kcal/mol" />
       <img src="https://img.shields.io/badge/RMSD-0.393%20%C3%85-059669?style=flat-square" alt="0.393 A" />
       <br />
-      <sub>End-to-end <em>in silico</em> drug discovery benchmark using wild-type <em>S. aureus</em> DHFR (<code>2W9G</code>, 1.95 Å) &amp; FDA-approved Trimethoprim — featuring Ramachandran validation (<code>96.4%</code> favored, <code>0</code> outliers), AutoDock Vina v1.2.7 co-crystal re-docking (<code>0.393 Å</code> RMSD with NADPH cofactor control), ray-traced PyMOL 3D interaction renders, and standardized DFT/ADMET/MD protocols.</sub>
+      <sub>Reproducible reference validation benchmark using wild-type <em>S. aureus</em> DHFR (<code>2W9G</code>, 1.95 Å) &amp; FDA-approved Trimethoprim — Ramachandran QC (<code>96.4%</code> favored, <code>0</code> outliers), AutoDock Vina v1.2.7 co-crystal re-docking (<code>0.393 Å</code> RMSD with NADPH cofactor control), ray-traced PyMOL 3D renders, and standardized protocols.</sub>
     </td>
   </tr>
 </table>
