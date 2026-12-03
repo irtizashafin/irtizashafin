@@ -44,7 +44,7 @@
     <text x="64" y="130" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">Irtiza Hassan Shafin</text>
 
     <!-- Subtitle -->
-    <text x="64" y="168" font-size="19" font-weight="500" fill="#CBD5E1">Computational Drug Design  &#8226;  Molecular Modeling  &#8226;  Clinical Lab Science</text>
+    <text x="64" y="168" font-size="19" font-weight="500" fill="#CBD5E1">Computational Drug Design  &#8226;  Clinical Lab Science  &#8226;  Agentic AI</text>
 
     <!-- Accent Bar -->
     <rect x="64" y="192" width="128" height="3.5" rx="1.75" fill="url(#accent-dark)"/>
